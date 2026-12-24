@@ -901,6 +901,17 @@ section.alt {
   font-weight: 700;
 }
 
+/* Vanlege dagar: dempa, så unntaka er lette å få auge på. */
+.jul-tid.vanleg {
+  color: var(--color-text-muted);
+  font-size: 1.05rem;
+}
+
+.jul-liste li:has(.vanleg) .jul-dag {
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
 .jul-helsing {
   text-align: center;
   font-family: var(--font-heading);
