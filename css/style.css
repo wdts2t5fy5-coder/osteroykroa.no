@@ -956,6 +956,12 @@ section.alt {
   line-height: 1.55;
 }
 
+.meny-forklaring p + p {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--color-border);
+}
+
 .meny-forklaring strong {
   color: var(--color-primary);
 }
