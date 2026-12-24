@@ -914,13 +914,27 @@ section.alt {
 
 .jul-helsing {
   text-align: center;
+  margin: 34px 0 0;
+}
+
+.jul-helsing-opptakt {
+  display: block;
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+}
+
+.jul-helsing-stor {
+  display: block;
   font-family: var(--font-heading);
-  font-size: 1.15rem;
+  font-size: 1.75rem;
+  line-height: 1.25;
   color: var(--color-primary);
-  margin: 28px 0 0;
+  margin-top: 8px;
+  text-wrap: balance;
 }
 
 @media (max-width: 420px) {
   .jul-varsel h2 { font-size: 1.55rem; }
   .jul-liste li { gap: 10px; }
+  .jul-helsing-stor { font-size: 1.45rem; }
 }
